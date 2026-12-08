@@ -1,0 +1,5 @@
+Activity journal - Sherifa Badra
+900241467
+ 
+Dec 8: completed isa.cpp and isa.h with AI help; checked that the 3 tests give the same output.
+completed parser.cpp and parser.h with AI help  set up the project on my Mac to build and test it.
