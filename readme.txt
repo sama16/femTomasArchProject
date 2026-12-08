@@ -3,8 +3,8 @@ CSCE 3301 Computer Architecture - Fall 2026 - Project 2
 
 Team
 ----
-  Sama Almallak    ID: ________   (group leader)
-  Member 2         ID: ________
+  Sama Almallak    ID: 900246569   (group leader)
+  Sherifa Badra    ID: 900241467
   Member 3         ID: ________
 
 Build and run
