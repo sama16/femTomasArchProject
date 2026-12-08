@@ -1,5 +1,18 @@
-Activity journal - Sama Almallak
+Activity journal - Sama Almallak (group leader)
 Format: Mon DD, HH:MM: what you did
 
 Dec 5, 23:30: read the project description, set up the repository and folder structure.
 Dec 5, 23:45: generated the first version of the simulator core with an AI assistant (see Report/AI_usage_log.md); started reviewing it.
+Dec 6, 12:20: created the GitHub repository and pushed the project; installed Git and the g++ compiler on my laptop.
+Dec 6, 12:30: built and ran the simulator on Windows; checked the three test programs (test 2: 90 cycles, IPC 0.389, 54.55% mispredictions).
+Dec 6, 12:40: studied how the Tomasulo core works: issue, execute, write, commit, the ROB and register renaming.
+Dec 6, 12:45: chose Dear ImGui + SDL2 for the GUI bonus (#1 + #2) and worked on the GUI with AI assistance.
+Dec 6, 14:15: asked for a simpler GUI layout; built and tested it on my laptop.
+Dec 7, 11:45: designed the final pink GUI: one screen with buttons and one table at a time.
+Dec 7, 12:30: worked on bonus #3 (hardware configuration file) with AI assistance; tested it with sample.cfg (same results) and MUL cycles=6 (34 -> 28 cycles).
+Dec 7, 12:35: cleaned up the git history and pushed the updates.
+Dec 8, 19:10: traced the whole project file by file and divided the files between the team.
+Dec 8, 19:20: simplified tomasulo.cpp with AI assistance so every stage is easy to read; re-checked the test results.
+Dec 8, 22:30: made the Tomasulo core student friendly (no pointers, one step per line) and tested it.
+Dec 8, 22:40: rewrote parser.h / parser.cpp in a simpler style and simplified main.cpp and the config files; rebuilt and verified the three tests give the same results.
+Dec 8, 22:50: tested the GUI step by step (stations, ROB, registers, memory) and prepared the demo.
